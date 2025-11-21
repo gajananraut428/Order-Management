@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; background:#f5f7fa; color:#222; }
+.container { max-width:900px; margin:24px auto; padding:16px; }
+.card { background:#fff; border:1px solid #e1e4e8; padding:16px; margin-bottom:16px; border-radius:6px; }
+input, select { padding:8px; margin-right:8px; margin-top:6px; }
+button { padding:8px 12px; }
+.itemRow { display:flex; gap:8px; align-items:center; margin-bottom:8px; }
+.removeBtn { background:#ef5350; color:#fff; border:none; padding:6px 8px; }
+#customersList, #ordersList { margin-top:12px; }
+.order { border-top:1px solid #eee; padding-top:8px; margin-top:8px; }
